@@ -3,8 +3,9 @@
 ## Title-esES: RuEn Traductor
 ## Notes: Offline chat translator (Russian/English/Portuguese <-> Spanish) for WoW 5.4.8.
 ## Notes-esES: Traductor de chat offline (Ruso/Ingles/Portugues <-> Espanol) para WoW 5.4.8.
-## Author: ISAIAS
-## Version: 1.1.0.1
+## Author: isaias4029 (original), warrinton (mejoras)
+## Version: 1.1.0.2
+## X-Credits: Original design and creation by isaias4029 (Discord @isaias4029). Improvements, new options and WIM 3.6.18 support by warrinton (Discord @warrinton).
 ## SavedVariables: RuEnTranslatorDB
 ## OptionalDeps:
 

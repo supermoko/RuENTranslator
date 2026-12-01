@@ -166,6 +166,7 @@ L["MINIMAP_RESET"]         = "Botón del minimapa devuelto a su posición origin
 L["OPT_MINIMAP_MOVE"]      = "Permitir mover el botón"
 L["OPT_MINIMAP_MOVE_TIP"]  = "Si lo desactivas, el botón queda fijo en su posición actual y no se puede arrastrar."
 L["UI_OPEN"]             = "Abrir ventana de RuEn Translator"
+L["UI_CREDITS"]          = "|cffffd100Créditos|r\nDiseño y creación original: |cffffffffisaias4029|r (Discord: @isaias4029).\nMejoras, nuevas opciones y compatibilidad con WIM 3.6.18: |cffffffffwarrinton|r (Discord: @warrinton).\nWorld of Warcraft es una marca de Blizzard Entertainment. Este addon no está respaldado por Blizzard."
 L["UI_LAUNCHER_DESC"]    = "Todas las opciones están en la ventana propia del addon (también: /ret ui)."
 L["HELP_COLOR"]          = "/ret color <RRGGBB> - color de la traducción"
 L["HELP_FONT"]           = "/ret fontsize <8-24|off> - tamaño de fuente de las ventanas de chat"

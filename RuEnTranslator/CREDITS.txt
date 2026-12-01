@@ -1,0 +1,25 @@
+RuEn Translator - Créditos
+==========================
+
+Diseño y creación original
+  isaias4029  (Discord: @isaias4029)
+
+Mejoras y nuevas opciones
+  warrinton  (Discord: @warrinton)
+  Mejoras, varias opciones nuevas y compatibilidad con WIM 3.6.18
+  (versión adaptada WIM-3.6.18-ruen1: botones RU / EN e historial en las ventanas de
+  susurros, mediante la API pública RuEnTranslatorAPI).
+
+Otros addons
+  - WoWChatTranslator: la v1.1.0.0 incorporó su contenido (portugués y entradas de los
+    diccionarios).
+  - WIM (WoW Instant Messenger) es un addon independiente de sus propios autores; no se
+    incluye en RuEn Translator.
+
+Diccionarios
+  Ruso, inglés y portugués -> español, ampliados con frases de chat de WoW.
+
+World of Warcraft
+  World of Warcraft y Blizzard Entertainment son marcas registradas de Blizzard
+  Entertainment, Inc. Este addon no está creado, respaldado ni patrocinado por Blizzard.
+  Usa solo la API pública de addons del juego.

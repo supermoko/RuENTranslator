@@ -1,5 +1,10 @@
 --[[
     RuEnTranslator - Core.lua  (FASE 1: estructura base)
+
+    Créditos (ver CREDITS.txt):
+      - Diseño y creación original: isaias4029 (Discord: @isaias4029).
+      - Mejoras, nuevas opciones y compatibilidad con WIM 3.6.18: warrinton (Discord: @warrinton).
+      - World of Warcraft es una marca de Blizzard Entertainment. Addon no oficial.
     Cliente objetivo: WoW 5.4.8 (Mists of Pandaria) - Interface 50400, Lua 5.1
 
     Contenido:
@@ -23,7 +28,7 @@ local ADDON_NAME, ns = ...   -- ns: tabla privada compartida entre los archivos 
 local L = ns.L
 
 ns.name    = ADDON_NAME
-ns.version = "1.1.0.1"
+ns.version = "1.1.0.2"
 
 ------------------------------------------------------------------------
 -- 1. Valores por defecto

@@ -5,6 +5,14 @@ Traduce **ruso, inglés y portugués → español** y, en sentido contrario, lo 
 escribes en español → ruso o inglés**. Funciona con diccionarios locales, sin conexión a
 internet ni dependencias.
 
+**Diseño y creación original:** isaias4029 (Discord: @isaias4029).
+**Mejoras, nuevas opciones y compatibilidad con WIM 3.6.18:** warrinton (Discord: @warrinton).
+
+## Novedades de la v1.1.0.2
+
+- Créditos: `CREDITS.txt`, autores en el `.toc`, en la cabecera de `Core.lua` y en el panel
+  de Menú > Interfaz > AddOns > RuEn Translator. Sin cambios en el funcionamiento.
+
 ## Novedades de la v1.1.0.1
 
 - API pública `RuEnTranslatorAPI` para que otros addons usen los botones RU/EN (la usa WIM).
@@ -34,7 +42,7 @@ internet ni dependencias.
 3. Inicia el juego. En la pantalla de selección de personaje, pulsa **Addons** y comprueba
    que *RuEn Translator* está activado. Si aparece como "desactualizado", marca
    **Cargar addons desactualizados**.
-4. Al entrar verás en el chat: `[RuEn] v1.1.0.1 cargado`.
+4. Al entrar verás en el chat: `[RuEn] v1.1.0.2 cargado`.
 
 ## Uso rápido
 

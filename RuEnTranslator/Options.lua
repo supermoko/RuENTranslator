@@ -884,6 +884,12 @@ local function BuildLauncher()
         ns:ShowWindow()
     end)
 
+    -- v1.1.0.2: créditos
+    local credits = launcher:CreateFontString(nil, "ARTWORK", "GameFontHighlightSmall")
+    credits:SetPoint("TOPLEFT", launcher, "TOPLEFT", 16, -118)
+    credits:SetWidth(560); credits:SetJustifyH("LEFT")
+    credits:SetText(L["UI_CREDITS"])
+
     launcher.refresh, launcher.okay, launcher.cancel, launcher.default = function() end, function() end, function() end, function() end
     InterfaceOptions_AddCategory(launcher)
 end
