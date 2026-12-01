@@ -1,0 +1,23 @@
+## Interface: 50400
+## Title: RuEn Translator
+## Title-esES: RuEn Traductor
+## Notes: Offline chat translator (Russian/English/Portuguese <-> Spanish) for WoW 5.4.8.
+## Notes-esES: Traductor de chat offline (Ruso/Ingles/Portugues <-> Espanol) para WoW 5.4.8.
+## Author: ISAIAS
+## Version: 1.1.0.1
+## SavedVariables: RuEnTranslatorDB
+## OptionalDeps:
+
+Locales\esES.lua
+Core.lua
+Detect.lua
+Dict\Dict.lua
+Dict\ru.lua
+Dict\en.lua
+Dict\pt.lua
+Dict\Custom.lua
+GameDB.lua
+Translator.lua
+Chat.lua
+Outgoing.lua
+Options.lua
