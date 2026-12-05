@@ -9,9 +9,12 @@ Traductor de chat **offline** para **World of Warcraft 5.4.8** (Mists of Pandari
 
 *Ventana de opciones (pestaña General) con la vista previa de una traducción, y los botones RU / EN junto a la caja de chat y en una ventana de susurros de WIM.*
 
+## Descargas
+- **RuEn Translator 1.1.0.2:** [descargar zip](https://github.com/supermoko/RuENTranslator/archive/refs/heads/main.zip) · [cómo instalarlo](#instalación)
+
 ## Instalación
-1. Descarga el zip de la versión que quieras.
-2. Copia la carpeta `RuEnTranslator` en `World of Warcraft/Interface/AddOns/`.
+1. Descarga el addon: **[RuEnTranslator (zip)](https://github.com/supermoko/RuENTranslator/archive/refs/heads/main.zip)**.
+2. Descomprime el zip. Dentro de la carpeta `RuENTranslator-main` está la carpeta `RuEnTranslator`: cópiala en `World of Warcraft/Interface/AddOns/`.
 3. Entra al juego y escribe `/ret ui` para abrir las opciones.
 
 Si tenías **WoWChatTranslator**, desactívalo: RuEn Translator ya incluye su contenido.
